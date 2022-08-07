@@ -1,3 +1,1 @@
-Welcome to the Devil-ser-bot-md wiki!
-
-Here are given some plugins
+https://gist.github.com/Moinudevil/256bcee9140d45df5db3b92625a10daf/raw
